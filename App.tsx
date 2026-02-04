@@ -91,7 +91,7 @@ const App: React.FC = () => {
             >
               <GerberaDaisy size={200} />
               <h2 className="text-3xl md:text-5xl font-bold text-[#D81B60] leading-snug px-4">
-                kamu tau ga bunga pink gerbera daisy?
+                kamu tau ga bunga yang namanya
               </h2>
               <h1 className="text-3xl md:text-5xl font-pacifico text-[#D81B60] leading-snug px-4">
                 pink gerbera daisy?
