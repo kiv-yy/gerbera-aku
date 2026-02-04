@@ -90,9 +90,12 @@ const App: React.FC = () => {
               className="space-y-12 flex flex-col items-center"
             >
               <GerberaDaisy size={200} />
-              <h2 className="text-3xl md:text-5xl font-pacifico text-[#D81B60] leading-snug px-4">
+              <h2 className="text-3xl md:text-5xl font-bold text-[#D81B60] leading-snug px-4">
                 kamu tau ga bunga pink gerbera daisy?
               </h2>
+              <h1 className="text-3xl md:text-5xl font-pacifico text-[#D81B60] leading-snug px-4">
+                pink gerbera daisy?
+              </h1>
               <motion.button
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
@@ -143,7 +146,8 @@ const App: React.FC = () => {
             >
               <div className="bg-white/40 backdrop-blur-md p-8 rounded-3xl shadow-lg border border-white/50">
                 <p className="text-[#880E4F] text-lg md:text-xl leading-relaxed font-medium">
-                  Nah karena bentuk bunga ini yang mirip matahari tapi warnanya pink kalem lucu gitu, bunga ini tuh melambangkan keceriaan dan ketulusan matahari dan juga keanggunan, kepolosan, dan kebaikann...
+                  Nah karena bentuk bunga ini yang mirip matahari tapi warnanya pink kalem lucu gitu, bunga ini tuh melambangkan keceriaan dan ketulusan matahari dan juga keanggunan, kepolosan, dan kebaikann
+                
                   <br /><br />
                   Bunga ini tuh cantiikkk banget deh buat aku ✨✨
                 </p>
@@ -170,7 +174,7 @@ const App: React.FC = () => {
             >
               <div className="bg-white/60 backdrop-blur-md p-8 rounded-3xl shadow-xl border border-pink-200">
                 <p className="text-[#880E4F] text-lg md:text-xl leading-relaxed font-medium italic">
-                  "Sama seperti kamuu, bunga ini itu mirippp banget sama kamu. Sifat kamu yang ceria tapi juga gentle yang bikin semua orang dari anak kecil sampe orang tua pasti suka sama kamu. Pink yang bener bener ngingetin aku ke kamu and juga bunga ini yang bisa bertahan hampir di segala musim yang mirip kayak kamu juga yang tetep bisa kuat menghadapi semua rintangan hidup iniiii"
+                  "Sama seperti kamuu, bunga ini itu mirippp banget sama andin. Sifat andin yang ceria tapi juga gentle yang bikin semua orang dari anak kecil sampe orang tua pasti suka sama kamu. Pink yang bener bener ngingetin aku ke kamu and juga bunga ini yang bisa bertahan hampir di segala musim yang mirip kayak kamu juga yang tetep bisa kuat menghadapi semua rintangan hidup iniiii"
                 </p>
               </div>
               
