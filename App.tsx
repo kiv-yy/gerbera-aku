@@ -97,7 +97,7 @@ const App: React.FC = () => {
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
                 onClick={nextStep}
-                className="bg-white text-[#F06292] border-2 border-[#F06292] px-12 py-4 rounded-full font-bold text-xl shadow-md hover:bg-pink-50 transition-all"
+                className="bg-white mb-20 text-[#F06292] border-2 border-[#F06292] px-12 py-4 rounded-full font-bold text-xl shadow-md hover:bg-pink-50 transition-all"
               >
                 ga tauu 🤔
               </motion.button>
@@ -145,7 +145,7 @@ const App: React.FC = () => {
                 <p className="text-[#880E4F] text-lg md:text-xl leading-relaxed font-medium">
                   Nah karena bentuk bunga ini yang mirip matahari tapi warnanya pink kalem lucu gitu, bunga ini tuh melambangkan keceriaan dan ketulusan matahari dan juga keanggunan, kepolosan, dan kebaikann...
                   <br /><br />
-                  Bunga ini tuh cantiikkk banget deh buat aku ✨
+                  Bunga ini tuh cantiikkk banget deh buat aku ✨✨
                 </p>
               </div>
               <motion.button
@@ -210,10 +210,10 @@ const App: React.FC = () => {
               >
                 {/* Letter Content */}
                 <div className="font-medium text-[#D81B60] text-sm md:text-base text-left space-y-4">
-                  <p>Meskipun aku belum bisa ngasih kamu bunganya yang asli tapi aku harap ini bisa jadi penyemangat kecil di tengah kehidupan semester 6 kamu yang surprisingly padat ini yaa...</p>
-                  <p>Maaf kalo belum bisa seromantis orang-orang lain soalnya aku juga masih belajar menghadapi hubungan kita iniii...</p>
+                  <p>Meskipun aku belum bisa ngasih kamu bunganya yang asli tapi aku harap ini bisa jadi penyemangat kecil di tengah kehidupan semester 6 kamu yang surprisingly padat ini yaaa</p>
+                  <p>Maaf kalo belum bisa seromantis orang-orang lain soalnya aku juga masih belajar menghadapi hubungan kita iniii</p>
                   <p>Pelan-pelan nanti kita belajar bersama-sama yaaa untuk menjadi lebih baik kedepannyaaaa...</p>
-                  <p className="text-right font-pacifico text-2xl mt-6">Love you mucchhhhhhh my andinnn❤️</p>
+                  <p className="text-right font-pacifico text-2xl mt-6">Love you mucchhhhh my andinnn❤️</p>
                 </div>
                 
                 {/* Decorative Seal */}
